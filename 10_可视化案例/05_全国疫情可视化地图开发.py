@@ -18,7 +18,7 @@ province_data_list = data_dict["areaTree"][0]["children"]
 # 组装每个省份和确诊人数为元组，并各个省的数据都封装入列表内
 data_list = []      # 绘图需要用的数据列表
 for province_data in province_data_list:
-    province_name = province_data["name"]                   # 省份名称
+    province_name = province_data["name"] + "省"            # 省份名称
     province_confirm = province_data["total"]["confirm"]    # 确诊人数
     data_list.append((province_name, province_confirm))
 
